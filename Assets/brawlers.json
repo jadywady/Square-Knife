@@ -1,0 +1,697 @@
+{
+  "brawlers": [
+    {
+      "name": "Shelly",
+      "id": "shelly",
+      "trio": "Ranger Ranch",
+      "rarity": "Starting",
+      "gender": "female"
+    },
+    {
+      "name": "Nita",
+      "id": "nita",
+      "trio": "Shaman Tribe",
+      "rarity": "Rare",
+      "gender": "female"
+    },
+    {
+      "name": "Colt",
+      "id": "colt",
+      "trio": "Ranger Ranch",
+      "rarity": "Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Bull",
+      "id": "bull",
+      "trio": "Retropolis",
+      "rarity": "Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Brock",
+      "id": "brock",
+      "trio": "Arcade",
+      "rarity": "Rare",
+      "gender": "male"
+    },
+    {
+      "name": "El Primo",
+      "id": "elprimo",
+      "trio": "Poco's Bandstand",
+      "rarity": "Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Barley",
+      "id": "barley",
+      "trio": "Townsfolk",
+      "rarity": "Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Poco",
+      "id": "poco",
+      "trio": "Poco's Bandstand",
+      "rarity": "Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Rosa",
+      "id": "rosa",
+      "trio": "Biodome",
+      "rarity": "Rare",
+      "gender": "female"
+    },
+    {
+      "name": "Jessie",
+      "id": "jessie",
+      "trio": "Junker Family",
+      "rarity": "Super Rare",
+      "gender": "female"
+    },
+    {
+      "name": "Dynamike",
+      "id": "dynamike",
+      "trio": "Gem Miners",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Rico",
+      "id": "rico",
+      "trio": "Arcade",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Darryl",
+      "id": "darryl",
+      "trio": "Pirates",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Penny",
+      "id": "penny",
+      "trio": "Pirates",
+      "rarity": "Super Rare",
+      "gender": "female"
+    },
+    {
+      "name": "Carl",
+      "id": "carl",
+      "trio": "Gem Miners",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Tick",
+      "id": "tick",
+      "trio": "Pirates",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "8-Bit",
+      "id": "8bit",
+      "trio": "Arcade",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Jacky",
+      "id": "jacky",
+      "trio": "Gem Miners",
+      "rarity": "Super Rare",
+      "gender": "female"
+    },
+    {
+      "name": "Gus",
+      "id": "gus",
+      "trio": "Ghost Station",
+      "rarity": "Super Rare",
+      "gender": "male"
+    },
+    {
+      "name": "Bo",
+      "id": "bo",
+      "trio": "Shaman Tribe",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Piper",
+      "id": "piper",
+      "trio": "Townsfolk",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Pam",
+      "id": "pam",
+      "trio": "Junker Family",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Frank",
+      "id": "frank",
+      "trio": "Mortuary",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Bibi",
+      "id": "bibi",
+      "trio": "Retropolis",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Emz",
+      "id": "emz",
+      "trio": "Mortuary",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Bea",
+      "id": "bea",
+      "trio": "Biodome",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Gale",
+      "id": "gale",
+      "trio": "Snowtel",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Nani",
+      "id": "nani",
+      "trio": "Junker Family",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Colette",
+      "id": "colette",
+      "trio": "Gift Shop",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Edgar",
+      "id": "edgar",
+      "trio": "Gift Shop",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Stu",
+      "id": "stu",
+      "trio": "Stunt Show",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Belle",
+      "id": "belle",
+      "trio": "Goldarm Gang",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Griff",
+      "id": "griff",
+      "trio": "Gift Shop",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Ash",
+      "id": "ash",
+      "trio": "Castle Courtyard",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Lola",
+      "id": "lola",
+      "trio": "Brawlywood",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Grom",
+      "id": "grom",
+      "trio": "Castle Courtyard",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Bonnie",
+      "id": "bonnie",
+      "trio": "Stunt Show",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Sam",
+      "id": "sam",
+      "trio": "Goldarm Gang",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Mandy",
+      "id": "mandy",
+      "trio": "Candyland",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Maisie",
+      "id": "maisie",
+      "trio": "Starr Theatre",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Hank",
+      "id": "hank",
+      "trio": "Deep Sea",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Pearl",
+      "id": "pearl",
+      "trio": "Goldarm Gang",
+      "rarity": "Epic",
+      "gender": "female"
+    },
+    {
+      "name": "Larry & Lawrie",
+      "id": "larrylawrie",
+      "trio": "Starr Park Hub",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Angelo",
+      "id": "angelo",
+      "trio": "Swamp of Love",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Berry",
+      "id": "berry",
+      "trio": "Candyland",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Shade",
+      "id": "shade",
+      "trio": "Ghost Station",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Meeple",
+      "id": "meeple",
+      "trio": "Board Games",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Trunk",
+      "id": "trunk",
+      "trio": "Enchanted Woods",
+      "rarity": "Epic",
+      "gender": "male"
+    },
+    {
+      "name": "Mortis",
+      "id": "mortis",
+      "trio": "Mortuary",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Tara",
+      "id": "tara",
+      "trio": "Mystic Wanderers",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Gene",
+      "id": "gene",
+      "trio": "Mystic Wanderers",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Max",
+      "id": "max",
+      "trio": "Superheroes",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Mr. P",
+      "id": "mrp",
+      "trio": "Snowtel",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Sprout",
+      "id": "sprout",
+      "trio": "Biodome",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Lou",
+      "id": "lou",
+      "trio": "Snowtel",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Byron",
+      "id": "byron",
+      "trio": "Townsfolk",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Ruffs",
+      "id": "ruffs",
+      "trio": "Starr Force",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Squeak",
+      "id": "squeak",
+      "trio": "Starr Force",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Buzz",
+      "id": "buzz",
+      "trio": "Velocirapids",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Fang",
+      "id": "fang",
+      "trio": "Starr Theatre",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Eve",
+      "id": "eve",
+      "trio": "Starr Force",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Janet",
+      "id": "janet",
+      "trio": "Stunt Show",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Otis",
+      "id": "otis",
+      "trio": "Deep Sea",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Buster",
+      "id": "buster",
+      "trio": "Starr Theatre",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Gray",
+      "id": "gray",
+      "trio": "Brawlywood",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "R-T",
+      "id": "rt",
+      "trio": "Starr Park Hub",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Willow",
+      "id": "willow",
+      "trio": "Swamp of Love",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Doug",
+      "id": "doug",
+      "trio": "Velocirapids",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Chuck",
+      "id": "chuck",
+      "trio": "Ghost Station",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Charlie",
+      "id": "charlie",
+      "trio": "Bizarre Circus",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Mico",
+      "id": "mico",
+      "trio": "Brawlywood",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Melodie",
+      "id": "melodie",
+      "trio": "Karaoke",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Lily",
+      "id": "lily",
+      "trio": "Enchanted Woods",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Clancy",
+      "id": "clancy",
+      "trio": "Deep Sea",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Moe",
+      "id": "moe",
+      "trio": "Castle Courtyard",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Juju",
+      "id": "juju",
+      "trio": "Oddities Shop",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Ollie",
+      "id": "ollie",
+      "trio": "Skate Beats",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Lumi",
+      "id": "lumi",
+      "trio": "Madevil Manor",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Finx",
+      "id": "finx",
+      "trio": "Escape Room",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Jae-Yong",
+      "id": "jaeyong",
+      "trio": "Karaoke",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Alli",
+      "id": "alli",
+      "trio": "Swamp of Love",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Mina",
+      "id": "mina",
+      "trio": "Skate Beats",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Ziggy",
+      "id": "ziggy",
+      "trio": "Illusion Wizards",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Gigi",
+      "id": "gigi",
+      "trio": "Oddities Shop",
+      "rarity": "Mythic",
+      "gender": "female"
+    },
+    {
+      "name": "Glowbert",
+      "id": "glowbert",
+      "trio": "Aquarium",
+      "rarity": "Mythic",
+      "gender": "male"
+    },
+    {
+      "name": "Spike",
+      "id": "spike",
+      "trio": "Ranger Ranch",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Crow",
+      "id": "crow",
+      "trio": "Retropolis",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Leon",
+      "id": "leon",
+      "trio": "Shaman Tribe",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Sandy",
+      "id": "sandy",
+      "trio": "Mystic Wanderers",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Surge",
+      "id": "surge",
+      "trio": "Superheroes",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Amber",
+      "id": "amber",
+      "trio": "Poco's Bandstand",
+      "rarity": "Legendary",
+      "gender": "female"
+    },
+    {
+      "name": "Meg",
+      "id": "meg",
+      "trio": "Superheroes",
+      "rarity": "Legendary",
+      "gender": "female"
+    },
+    {
+      "name": "Chester",
+      "id": "chester",
+      "trio": "Candyland",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Cordelius",
+      "id": "cordelius",
+      "trio": "Enchanted Woods",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Kit",
+      "id": "kit",
+      "trio": "Starr Toon Studios",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Draco",
+      "id": "draco",
+      "trio": "Madevil Manor",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Kenji",
+      "id": "kenji",
+      "trio": "Sushi Joint",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Pierce",
+      "id": "pierce",
+      "trio": "Velocirapids",
+      "rarity": "Legendary",
+      "gender": "male"
+    },
+    {
+      "name": "Kaze",
+      "id": "kaze",
+      "trio": "Sushi Joint",
+      "rarity": "Ultra Legendary",
+      "gender": "female"
+    }
+  ]
+}
